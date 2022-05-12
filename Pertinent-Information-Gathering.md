@@ -1,5 +1,5 @@
 ## Name: Karthik R Khatavkar
-## Roll n0: 1212
+## Roll no: 1212
 ## Table 1: Information Collected by various sources
 |SL.NO|Project Name|Electronic components|Mechanical components|Mechanism/working principle identified |Links|
 |-----|------------|---------------------|---------------------|---------------------------------------|-----|   
