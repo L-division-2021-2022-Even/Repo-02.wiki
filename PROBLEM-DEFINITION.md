@@ -49,7 +49,7 @@ Design a Vermicomposting modern Agri bot which must be portable and eco friendly
 |3.|Only Loam soil|
 |4.|dimension's 2ft×2ft×2ft|
 |5.|weight Less than 5kg|
-|6.|Cost Less than 3,000 Rs|
+|6.|Cost Less than 3,000 Rs |
 
 
 
