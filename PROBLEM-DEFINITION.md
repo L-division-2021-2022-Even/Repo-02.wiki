@@ -10,7 +10,7 @@
 |5.|What kind of waste do you want to add in the compost?|Only Biodegradable waste. |Constraint|
 |6.|How many kind of worms do you want to compost?|Any one type of worm if it's available |Constraint|
 |7.|Which type of container you want for Vermicompost production?|Like Bottom bins, Wooden container, plastic container or bamboo .|Objective|
-|8.|what kind of soil you want to add to compost?|loam soil |Constraint|
+|8.|what kind of soil you want to add to the compost?|loam soil |Constraint|
 |9.|what should be the dimensions of the model?|2ft×2ft×2ft|Constraint|
 |10.|what is the main feature u need in this Agri bot?| It should prepare compost within 24 hours. |Objective|
 |11.|Do u need advance irrigation system in the Agri bot? |no not necessary |Objective|
