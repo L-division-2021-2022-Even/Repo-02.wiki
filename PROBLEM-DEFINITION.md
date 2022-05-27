@@ -4,7 +4,7 @@
 |Sl No| Questions| Answers | Objective/function/Constraints |
 |-----|----------|---------|--------------------------------|
 |1.|What functions you want the Robot to assist you with?|To collect Crop residues, weed biomass, Vegetable waste etc. |Function|
-|2.|Do you want the robot to Track livestock and stop when some obstacle is found |No |Objective|
+|2.|Do you want proper covering of compost after it is ready?|Yes i want it to be packed properly.|Objective|
 |3.|Do you want the bot to collect and store  the decayed crops in container?|Yes i want to. |Function|
 |4.|How long you want to store the compost?|Till the compost mixes up properly. |Objective|
 |5.|What kind of waste do you want to add in the compost?|Only Biodegradable waste. |Constraint|
@@ -20,7 +20,7 @@
 |15.|How much cost is required for building complete bot?|Less than 3,000 Rs |Constraint|
 |16.|Do u want the earthworms to be collected by bot?|No, we will add Manually |Objective|
 |17.|Do u want the bot to mix the collected waste?|yes it should mix the collected waste. |Function|
-|18.|Do u want the bot to dispense the water in the container for making compost | yes,it should be able to dispense water from the container||Function|
+|18.|Do u want the bot to dispense the water in the container for making compost | yes,it should be able to dispense water from the container|Function|
 |19.|Do you want the bot to notify when the container is empty?| yes i want it to| Function|
 |20.|Do you want  the bot to notify when the container is overloaded| yes ,i need this feature |Function|
 
