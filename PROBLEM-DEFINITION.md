@@ -20,7 +20,7 @@
 |15.|How much cost is required for building complete bot?|Less than 3,000 Rs |Constraint|
 |16.|Do u want the earthworms to be collected by bot?|No, we will add Manually |Objective|
 |17.|Do u want the bot to mix the collected waste?|yes it should mix the collected waste. |Function|
-|18.|Do u want the bot to dispense the water in the container for making compost | yes,it should be able to dispense water from the container|Function|
+|18.|Do u want the bot to dispense the water from the container| yes,it should be able to dispense water from the container|Function|
 |19.|Do you want the bot to notify when the container is empty?| yes i want it to| Function|
 |20.|Do you want  the bot to notify when the container is overloaded| yes ,i need this feature |Function|
 
