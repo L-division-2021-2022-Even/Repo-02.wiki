@@ -5,7 +5,7 @@
 |-----|----------|---------|--------------------------------|
 |1.|What functions you want the Robot to assist you with?|To collect Crop residues, weed biomass, Vegetable waste etc. |Function|
 |2.|Do you want the robot to Track livestock and stop when some obstacle is found |No |Objective|
-|3.|Do you want to collect and store  the decayed crops in container?|Yes i want to. |Function|
+|3.|Do you want the bot to collect and store  the decayed crops in container?|Yes i want to. |Function|
 |4.|How long you want to store the compost?|Till the compost mixes up properly. |Objective|
 |5.|What kind of waste do you want to add in the compost?|Only Biodegradable waste. |Constraint|
 |6.|How many kind of worms do you want to compost?|Any one type of worm if it's available |Constraint|
