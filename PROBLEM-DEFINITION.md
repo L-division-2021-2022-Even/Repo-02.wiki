@@ -66,7 +66,7 @@ soil to be added should be only loam soil, the dimensions should not exceed 2ftx
 |2.|Collect the decayed crops and store them in container|
 |3.|Indication when the compost is ready|
 |4.|Proper mixing of collected waste |
-|5.|Proper dispense of water for mixing the compost|
+|5.|Proper dispense of water after mixing the compost|
 |6.|Indication when the container is empty|
 |7.|Indication when the container is overloaded|
 
