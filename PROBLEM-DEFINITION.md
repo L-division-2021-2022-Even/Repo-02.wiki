@@ -41,8 +41,8 @@
 Design a Vermicomposting modern Agri bot which must be portable and eco friendly, it should be able to mix compost properly and it should consist of container like bottom bins ,wooden container ,plastic or bamboo.
 
 
-### 1.2 Identify Clients's constraints
-|SI.No| COnstraint |
+### 1.2 Identify Client's constraints
+|SI.no| Constraint |
 |-----|------------|
 |1.|Only Biodegradable waste should be added|
 |2.|Size of the container should be less than 1 feet|
@@ -55,7 +55,7 @@ Design a Vermicomposting modern Agri bot which must be portable and eco friendly
 
 #### Problem definition version 1.2
 Design a Vermicomposting modern Agri bot which must be portable and eco friendly,  ,It should be able to mix compost properly and it should consist of container like bottom bins ,wooden container ,plastic or bamboo. and it should collect only biodegradable waste, and
-soil to be added should be only loam soil, the dimensions should not exceed 2ftx2ftx2ft and weight of bot should be less than 5kg and budget to build should not exceed Rs. 3000.
+soil to be added should be only loam soil, the dimensions should not exceed 2ftx2ftx2ft and weight of bot should be less than 5kg and budget to build should not exceed Rs 3000.
 
 
 
