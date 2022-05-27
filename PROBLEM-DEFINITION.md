@@ -33,7 +33,7 @@
 |2.|Proper mixing of the compost|
 |3.|Maintainance of moisture content in the compost|
 |4.|Heating of the collected waste|
-|5.|Bot must be Portable and eco friendly|
+|5.|Bot must be stationary and user friendly |
 |6.|Proper convering of the compost when it is done |
 
 
