@@ -71,8 +71,8 @@ soil must be added only loam soil, its dimensions should not exceed 2ftx2ftx2ft 
 |7.|Indication when the container is overloaded|
 
 #### Problem definition version 1.3
-Design a Vermicomposting modern Agri bot which must be portable and eco friendly, must stops when some obstacle's finds ,it should able to mix compost properly and it should consists container like bottom bins ,wooden container ,plastic or bamboo. and should collect only biodegradable waste, and
-soil must be added only loam soil, its dimensions should not exceed 2ftx2ftx2ft and weight of bot should be less than 5kg and budget to build should not exceed Rs. 3000.it should Collect Crops residues, weed biomass, Vegetable waste and should store them in container and proper dispense of water to compost ,bot should indicate to user when the container is empty ,overloaded and when the compost is ready to use.
+Design a Vermicomposting modern Agri bot which should be portable and eco friendly, must stop when some obstacle is found ,it should be able to mix compost properly and it should consists container like bottom bins ,wooden container ,plastic or bamboo. and it should collect only biodegradable waste, and
+only loam soil should be added, its dimensions should not exceed 2ftx2ftx2ft and weight of bot should be less than 5kg and budget to build should not exceed Rs. 3000.It should Collect Crops residues, weed biomass, Vegetable waste and store them in container,proper dispense of water ,bot should indicate to user when the container is empty ,overloaded and when the compost is ready to use.
 
 
 
