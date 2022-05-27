@@ -4,7 +4,7 @@
 |Sl No| Questions| Answers | Objective/function/Constraints |
 |-----|----------|---------|--------------------------------|
 |1.|What functions you want the Robot to assist you with?|To collect Crop residues, weed biomass, Vegetable waste etc. |Function|
-|2.|Do you want proper covering of compost after it is ready?|Yes i want it to be packed properly.|Objective|
+|2.|Do you want proper covering of the compost after it is ready?|Yes i want it to be packed properly.|Objective|
 |3.|Do you want the bot to collect and store  the decayed crops in container?|Yes i want to. |Function|
 |4.|How long you want to store the compost?|Till the compost mixes up properly. |Objective|
 |5.|What kind of waste do you want to add in the compost?|Only Biodegradable waste. |Constraint|
